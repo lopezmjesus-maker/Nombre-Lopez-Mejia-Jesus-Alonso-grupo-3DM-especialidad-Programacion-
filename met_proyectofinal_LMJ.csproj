@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FFFEACA5-D710-4C95-A5F2-2F8EE591DD44}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>met_proyectofinal_LMJ</RootNamespace>
+    <AssemblyName>met_proyectofinal_LMJ</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Alumno_LMJ.cs" />
+    <Compile Include="areadeuncirculo_LMJ.cs" />
+    <Compile Include="areadeuntriangulo_LMJ.cs" />
+    <Compile Include="binomio_al_cuadrado_LMJ.cs" />
+    <Compile Include="Binomio_al_cubo_LMJ.cs" />
+    <Compile Include="coseno_LMJ.cs" />
+    <Compile Include="definiciondederivada_LMJ.cs" />
+    <Compile Include="Diferencia_de_cuadrados_LMJ.cs" />
+    <Compile Include="Dostancia_entre_dos_puntos_LMJ.cs" />
+    <Compile Include="Formula_Cuadratica_LMJ.cs" />
+    <Compile Include="pendientedeunarecta_LMJ.cs" />
+    <Compile Include="pendienteordenadaalorigen_LMJ.cs" />
+    <Compile Include="Producto_de_logaritmos_LMJ.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="seno_LMJ.cs" />
+    <Compile Include="tangenteyangulos_LMJ.cs" />
+    <Compile Include="Teorema_de_pitagoras_LMJ.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
